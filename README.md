@@ -62,18 +62,6 @@ Built a full-stack e-commerce platform with **React** on the frontend and **Spri
 
 ---
 
-### 📈 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dharaneesh00&show_icons=true&count_private=true&hide_border=true&bg_color=D90429&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharaneesh00&layout=compact&hide_border=true&bg_color=D90429&title_color=FFFFFF&text_color=FFFFFF" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dharaneesh00&hide_border=true&background=D90429&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=FFFFFF" />
-</p>
-
----
 
 ### 🌐 Connect with Me
 
