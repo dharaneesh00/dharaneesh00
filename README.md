@@ -65,6 +65,7 @@ Built a full-stack e-commerce platform with **React** on the frontend and **Spri
 
 ### 🌐 Connect with Me
 
+
 <p align="left">
   <a href="https://www.linkedin.com/in/dharaneesh-rm-235b9228b/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" />
@@ -73,6 +74,10 @@ Built a full-stack e-commerce platform with **React** on the frontend and **Spri
   <a href="mailto:rmdharaneeshh@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" />
   </a>
+  &nbsp;
+  <a href="https://www.instagram.com/bee.ing_dharaneesh/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" />
+  </a>
 </p>
 
 <p align="center">
@@ -80,4 +85,3 @@ Built a full-stack e-commerce platform with **React** on the frontend and **Spri
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=D90429&height=100&section=footer" width="100%" />
-<img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" />
